@@ -1,0 +1,26 @@
+.app-container{
+    background-color: #f1f5f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Roboto';
+    padding: 20px;
+}
+.faqs-container{
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    /* text-align: center; */
+    width: 90%;
+    border-radius: 10px;
+    box-shadow: 0px 4px 16px 0px #bfbfbf;
+}
+.heading{
+    text-align: center;
+    color: #cb8805;
+}
+.faqs-list-container{
+    list-style-type:none;
+    padding: 0px;
+}

@@ -1,0 +1,35 @@
+.faq-container{
+    width: 90%;
+    margin: auto;
+    margin-bottom: 10px;
+    border: 1px solid #d7dae6;
+    border-radius: 10px;
+    padding: 10px;
+}
+.question-container{
+    width: 97%;
+    display: flex;
+    /* justify-content: space-between; */
+}
+.question{
+    color: #52606d;
+    font-size: 20px;
+}
+.toggle-btn{
+    width: 10px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    margin-left: auto;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.toggle-btn-img{
+    width: 20px;
+}
+.answer{
+    color: #9aa5b1;
+}
+.seperator{
+    border: 1px solid #e4e7eb;
+}
